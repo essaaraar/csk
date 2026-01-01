@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSK Travels | Corporate Mobility & Logistics Solutions</title>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+<style>
+  html { scroll-behavior: smooth; }
+  body { padding-top: 80px; font-family: 'Inter', sans-serif; background: #f8fafc; }
+
+  section { scroll-margin-top: 110px; }
+
+  .card {
+    background: white; border-radius: 16px; padding: 32px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.1);
+  }
+
+  header h1 { animation: fadeDown 0.8s ease-out; }
+  header p, header h2 { animation: fadeUp 1s ease-out; }
+
+  @keyframes fadeDown { from { opacity:0; transform:translateY(-20px); } to { opacity:1; transform:translateY(0);} }
+  @keyframes fadeUp { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0);} }
+
+  .btn:hover { opacity: 0.9; transform: scale(1.03); transition: 0.3s ease; }
+</style>
+</head>
+<body>
+
+<!-- Sticky Navigation -->
+<nav class="bg-white shadow fixed w-full z-50 top-0 left-0">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <div class="text-blue-900 font-bold text-xl">CSK Travels</div>
+    <ul class="flex space-x-6 text-gray-700">
+      <li><a href="#about" class="hover:text-blue-900 transition">About</a></li>
+      <li><a href="#services" class="hover:text-blue-900 transition">Services</a></li>
+      <li><a href="#fleet-advantages" class="hover:text-blue-900 transition">Fleet & Advantages</a></li>
+      <li><a href="#tech-clients" class="hover:text-blue-900 transition">Technology & Clients</a></li>
+      <li><a href="#growth" class="hover:text-blue-900 transition">Roadmap</a></li>
+      <li><a href="#contact" class="hover:text-blue-900 transition">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<header class="bg-gradient-to-r from-blue-900 via-blue-800 to-indigo-900 text-white relative">
+  <img src="https://images.unsplash.com/photo-1509537255133-3e1c3a6d637d?auto=format&fit=crop&w=1920&q=80" alt="Corporate travel" class="absolute inset-0 w-full h-full object-cover opacity-30">
+  <div class="max-w-7xl mx-auto px-6 py-20 text-center relative z-10">
+    <h1 class="text-5xl font-bold mb-4">CSK Travels</h1>
+    <p class="text-xl mb-6">Corporate Mobility & Integrated Logistics Solutions</p>
+    <p class="text-lg mb-8">Reliable. Scalable. Future-Ready Transportation for Businesses.</p>
+    <h2 class="text-3xl font-semibold mb-6">Driving Businesses Forward with Smart Mobility & Logistics</h2>
+    <p class="max-w-2xl mx-auto mb-8">CSK Travels delivers end-to-end corporate mobility and logistics solutions designed for organizations that demand reliability, safety, and operational excellence. From executive travel to employee transportation and business logistics, we ensure seamless movement — every day, everywhere.</p>
+    <div class="flex justify-center gap-4">
+      <a href="#services" class="btn bg-yellow-500 text-blue-900 px-6 py-3 rounded font-semibold">Explore Our Services</a>
+      <a href="#contact" class="btn bg-white text-blue-900 px-6 py-3 rounded font-semibold">Contact Us</a>
+    </div>
+  </div>
+</header>
+
+<div class="max-w-7xl mx-auto px-6 py-12 space-y-16">
+
+  <!-- About Us -->
+  <section id="about" class="bg-white rounded-lg shadow p-8 flex flex-col md:flex-row items-center gap-6">
+    <img src="https://images.unsplash.com/photo-1562072545-7ef0e5a0aeb4?auto=format&fit=crop&w=600&q=80" alt="About CSK" class="w-full md:w-1/2 rounded-lg shadow">
+    <div class="md:w-1/2">
+      <h2 class="text-3xl font-bold text-blue-900 mb-4">About Us</h2>
+      <h3 class="text-xl font-semibold text-gray-800 mb-2">Who We Are</h3>
+      <p class="text-gray-700 mb-4">CSK Travels is a professionally managed Corporate Mobility and Logistics Company, headquartered in Bengaluru, India. Founded in 2019, CSK has grown steadily through a strong commitment to service quality, safety, and customer satisfaction.</p>
+      <ul class="list-disc list-inside text-gray-700">
+        <li>Consistent and reliable service delivery</li>
+        <li>Strong focus on driver welfare and compliance</li>
+        <li>Long-term value creation for corporate clients</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Vision & Mission -->
+  <section id="vision-mission" class="space-y-8">
+    <div class="bg-blue-50 rounded-lg shadow p-8">
+      <h2 class="text-3xl font-bold text-blue-900 mb-4">Our Vision</h2>
+      <p class="text-gray-700">To become a trusted global partner for corporate mobility and logistics, enabling businesses to operate efficiently through dependable, scalable, and future-ready transportation solutions.</p>
+    </div>
+    <div class="bg-blue-50 rounded-lg shadow p-8">
+      <h2 class="text-3xl font-bold text-blue-900 mb-4">Our Mission</h2>
+      <ul class="list-disc list-inside text-gray-700">
+        <li>Advanced technology platforms</li>
+        <li>Professionally trained chauffeurs and logistics personnel</li>
+        <li>Strong safety, compliance, and quality standards</li>
+        <li>A customer-first approach focused on long-term partnerships</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="space-y-8">
+    <h2 class="text-3xl font-bold text-blue-900 mb-6 text-center">Our Services</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="card flex flex-col">
+        <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1200&q=80" alt="Mobility Solutions" class="rounded mb-4 shadow-lg hover:scale-105 transition duration-500"/>
+        <h3 class="text-2xl font-semibold text-gray-800 mb-2">Corporate Mobility Solutions</h3>
+        <p class="text-gray-700 mb-4">We provide comprehensive transportation solutions tailored to enterprise needs:</p>
+        <ul class="list-disc list-inside text-gray-700 mb-4">
+          <li>Long-Term Leasing & Expatriate Cab Services</li>
+          <li>Employee Transportation Programs</li>
+          <li>Executive & VIP Travel Management</li>
+          <li>Airport Transfers</li>
+          <li>Local & Outstation Cab Services</li>
+        </ul>
+      </div>
+      <div class="card flex flex-col">
+        <img src="https://images.unsplash.com/photo-1557683316-973673baf926?auto=format&fit=crop&w=1200&q=80" alt="Logistics Services" class="rounded mb-4 shadow-lg hover:scale-105 transition duration-500"/>
+        <h3 class="text-2xl font-semibold text-gray-800 mb-2">Integrated Logistics Services</h3>
+        <p class="text-gray-700 mb-4">Our logistics services complement corporate mobility, ensuring seamless movement of goods alongside people:</p>
+        <ul class="list-disc list-inside text-gray-700">
+          <li>Corporate logistics and material movement</li>
+          <li>Last-mile delivery solutions</li>
+          <li>Dedicated vehicles for business logistics</li>
+          <li>Scheduled and on-demand goods transportation</li>
+          <li>Secure handling of time-sensitive consignments</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fleet & Advantages -->
+  <section id="fleet-advantages" class="grid md:grid-cols-2 gap-8">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80" alt="Fleet" class="w-full h-56 object-cover rounded-xl mb-4 shadow-lg hover:scale-105 transition duration-500"/>
+      <h2 class="text-3xl font-bold text-blue-900 mb-4">Fleet & Infrastructure</h2>
+      <ul class="list-disc list-inside text-gray-700">
+        <li>Sedans & SUVs</li>
+        <li>Premium and luxury cars</li>
+        <li>Tempo Travellers</li>
+        <li>Mini-buses and large coaches</li>
+        <li>Dedicated logistics vehicles</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2 class="text-3xl font-bold text-blue-900 mb-4">Why Choose CSK Travels</h2>
+      <ul class="list-disc list-inside text-gray-700">
+        <li>Transparent and competitive pricing</li>
+        <li>Rapid response and operational flexibility</li>
+        <li>Owned fleet ensuring control and reliability</li>
+        <li>Professionally trained, uniformed chauffeurs</li>
+        <li>Strict driver background verification</li>
+        <li>Strong safety, hygiene, and compliance protocols</li>
+        <li>Dedicated account management for corporate clients</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Technology & Clients -->
+  <section id="tech-clients" class="grid md:grid-cols-2 gap-8">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=1200&q=80" alt="Technology powered logistics" class="w-full h-56 object-cover rounded-xl mb-4 shadow-lg hover:scale-105 transition duration-500"/>
+      <h2 class="text-3xl font-bold text-blue-900 mb-4">Technology & Operations</h2>
+      <ul class="list-disc list-inside text-gray-700">
+        <li>Real-time vehicle tracking</li>
+        <li>Intelligent dispatch systems</li>
+        <li>Digital billing and payment solutions</li>
+        <li>Data-driven fleet optimization</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2 class="text-3xl font-bold text-blue-900 mb-4">Our Clients</h2>
+      <ul class="list-disc list-inside text-gray-700">
+        <li>Krones India Pvt. Ltd.</li>
+        <li>Krones Digital Solutions India Pvt. Ltd.</li>
+        <li>Brewing Wizards Pvt. Ltd.</li>
+        <li>LN Breweries Pvt. Ltd.</li>
+        <li>Echidna Software Pvt. Ltd.</li>
+        <li>Lumiere Technology Pvt. Ltd.</li>
+        <li>Vanavikas – Malleshwaram</li>
+        <li>Karnataka State Forest Development Corporation Ltd.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Roadmap -->
+  <section id="growth" class="card">
+    <h2 class="text-3xl font-bold text-blue-900 mb-4">Growth & Future Roadmap</h2>
+    <ul class="list-disc list-inside text-gray-700">
+      <li>Expansion into new metropolitan and Tier-2 cities</li>
+      <li>Gradual adoption of electric and eco-friendly vehicles</li>
+      <li>AI-enabled demand forecasting and fleet optimization</li>
+      <li>Strengthening the logistics vertical for enterprise clients</li>
+      <li>Subscription-based and contract-driven revenue models</li>
+    </ul>
+    <p class="text-gray-700 mt-2">CSK is committed to building a sustainable, technology-driven future for corporate transportation and logistics.</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="card bg-white rounded-lg shadow p-6 text-center space-y-4">
+    <h2 class="text-3xl font-bold text-blue-900 mb-4">Contact Us</h2>
+    <p class="text-gray-700">CSK Travels</p>
+    <p class="text-gray-700">#2340/2426, KTG College Road, Vivekananda Nagar, Sunkadakatte, Bengaluru – 560091</p>
+    <p class="text-gray-700">GSTIN: 29DZNPK7631E1ZZ</p>
+    <p class="text-gray-700">Email: <a href="mailto:info@csktravels.in" class="text-blue-600">info@csktravels.in</a></p>
+
+    <!-- Contact Form -->
+    <form class="max-w-md mx-auto mt-4 space-y-4">
+      <input type="text" placeholder="Full Name" class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+      <input type="email" placeholder="Email Address" class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+      <input type="tel" placeholder="Phone Number" class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+      <button type="submit" class="bg-blue-900 text-white px-6 py-2 rounded font-semibold w-full hover:bg-blue-800">Submit</button>
+    </form>
+  </section>
+
+</div>
+
+<script>
+  const sections = document.querySelectorAll("section");
+  const navLinks = document.querySelectorAll("nav a");
+  window.addEventListener("scroll", () => {
+    let current = "";
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 150;
+      if (window.scrollY >= sectionTop) current = section.getAttribute("id");
+    });
+    navLinks.forEach(link => {
+      link.classList.remove("text-blue-900", "font-bold");
+      if (link.getAttribute("href") === "#" + current) link.classList.add("text-blue-900", "font-bold");
+    });
+  });
+</script>
+
+</body>
+</html>
